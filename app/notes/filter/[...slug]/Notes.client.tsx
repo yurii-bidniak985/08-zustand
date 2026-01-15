@@ -38,7 +38,7 @@ export default function NotesClient({ activeTag }: { activeTag?: string }) {
         )}
       </header>
 
-      <NoteList notes={data?.notes} />
+      {data?.notes && data.notes.length > 0 && <NoteList notes={data.notes} />}
     </div>
   );
 }
